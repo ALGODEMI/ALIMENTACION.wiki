@@ -1,6 +1,12 @@
 
 
 
+# 2 GALLETA CHIPS DE BETABEL QUINOA
+
+https://www.facebook.com/share/r/1NfzzGNJDf/
+
+***
+
 # 1 SNACK DE BATATA (papa) con queso
 
 https://www.facebook.com/share/r/1B4HMnRf2R/
