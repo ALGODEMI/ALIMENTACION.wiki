@@ -2,7 +2,7 @@
 
 ***
 
-# 16. Betarraga, platano
+# 16. Betarraga, banana
 
 https://www.facebook.com/share/r/1BsnHJnLg2/
 
