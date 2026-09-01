@@ -7,7 +7,8 @@
 1/2 taza de leche vegetal o de cabra
 1 cucharadita de polvo para hornear
 
-Licuar 1 manzana con todos los otros ingredientes
+Licuar 1 manzana con todos los otros ingredientes.
+Las otras 3 manzanas de cortan en rodajas y se menzclan con lo de la licuadora. Se pueden agregar más rodajas manzanas de adorno.
 
 Horno 180 grados x 45 min
 
