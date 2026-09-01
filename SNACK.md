@@ -1,5 +1,20 @@
 
 
+
+
+
+# 7. Galletas de camote (tambien llamado boniato)
+
+300a 350 gr de boniato
+Huevo
+25 gr de cacao
+
+Horno 20 min 180 grados
+
+https://www.facebook.com/share/r/19XVK1JkBB/
+
+***
+
 # 6. Alfajor de avena
 
 https://www.facebook.com/share/r/1JeCV44DNF/
