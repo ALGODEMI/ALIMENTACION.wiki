@@ -1,6 +1,15 @@
 
 
 # 28. Mil hojas de manzana con huevo avena y leche de cabra
+4 manzanas 
+2 huevos 
+2 tazas de avena
+1/2 taza de leche vegetal o de cabra
+1 cucharadita de polvo para hornear
+
+Licuar 1 manzana con todos los otros ingredientes
+
+Horno 180 grados x 45 min
 
 https://www.facebook.com/share/r/1BjZ3WuYNW/
 
