@@ -2,12 +2,12 @@
 
 
 
-# 2. Perdida sostenible
+# 2. Perdida sostenible (nutriologo)
 
 https://www.instagram.com/perdidasostenible?igsi=MWtpajBsaXczMG0xYw==
 
 ***
 
-# 1. 'Ccolqque' (cocina Con olla)
+# 1. 'Ccolqque' (chef - cocina Con olla)
 
 https://www.facebook.com/share/1BkRUPCEgK/
