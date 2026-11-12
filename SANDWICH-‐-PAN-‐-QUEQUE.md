@@ -4,6 +4,17 @@
 
 
 
+
+
+
+
+
+# 6. Pan de quinoa con avena huevos
+
+https://www.facebook.com/share/r/19naaMCtrn/
+
+***
+
 # 5. Pan de camote (boniato o batata)
 2 Huevos
 1 batata
