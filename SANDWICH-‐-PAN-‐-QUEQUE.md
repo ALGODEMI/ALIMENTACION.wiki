@@ -2,6 +2,19 @@
 
 
 
+
+
+# 5. Pan de camote (boniato o batata)
+2 Huevos
+1 batata
+Leche en polvo
+Polvo de hornear
+
+https://www.facebook.com/share/r/1Krpv1U9PX/
+
+***
+
+
 # 4. Pan de papa huevo y yoghurt de coco
 
 https://www.instagram.com/reel/DdDqJZzR03R/?stkn=ZDkwNGNzaDU0aWU3
